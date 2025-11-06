@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Yeni Yemek Ekle"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/editTextYemekAdi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Yemek Adı"
+        android:inputType="text"
+        android:background="@null"
+        android:padding="8dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#CCCCCC"/>
+
+    <EditText
+        android:id="@+id/editTextMalzemeler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Malzemeler"
+        android:inputType="textMultiLine"
+        android:background="@null"
+        android:padding="8dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#CCCCCC"/>
+
+    <EditText
+        android:id="@+id/editTextTarif"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tarif"
+        android:inputType="textMultiLine"
+        android:background="@null"
+        android:padding="8dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#CCCCCC"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/buttonIptal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="İPTAL"
+            android:textColor="#666666"
+            android:background="?android:attr/selectableItemBackground"/>
+
+        <Button
+            android:id="@+id/buttonKaydet"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="KAYDET"
+            android:textColor="#666666"
+            android:background="?android:attr/selectableItemBackground"/>
+    </LinearLayout>
+</LinearLayout>
